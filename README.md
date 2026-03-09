@@ -1,1 +1,1 @@
-Get blight.
+Just Be!
